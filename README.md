@@ -1,85 +1,53 @@
+# Hi, I'm Harshitha N.
 
+**Software Engineer | Full-Stack Developer | AI Enthusiast**
 
-### Software Engineer | Full-Stack Developer | AI Enthusiast
+I build practical, scalable software with a focus on full-stack applications and AI-powered systems. I am especially interested in software engineering, backend development, generative AI, and turning complex ideas into reliable digital products.
 
-Building intelligent applications and scalable digital solutions through software engineering and emerging technologies.
+## About
 
-I'm a Computer Applications student with a strong interest in **Software Engineering, Full-Stack Development, Artificial Intelligence, and Backend Engineering**. I enjoy transforming ideas into functional applications, solving real-world problems, and continuously exploring new technologies.
+- Computer Applications student focused on industry-ready software engineering skills
+- Experience building applications across frontend, backend, databases, and AI
+- Exploring large language models, RAG systems, and multi-agent workflows
+- Interested in system design, cloud computing, DevOps, and open-source collaboration
+- Continuously improving problem-solving skills and data structures and algorithms
 
----
+## Technical Skills
 
-### ABOUT ME
+| Area | Technologies |
+|---|---|
+| Languages | Python, JavaScript, TypeScript, SQL |
+| Frontend | React.js, Next.js, HTML5, CSS3, Tailwind CSS |
+| Backend | Python, FastAPI, REST APIs |
+| Databases | PostgreSQL, MySQL |
+| AI | Generative AI, Large Language Models, RAG, AI Agents |
+| Tools | Git, GitHub, Docker, VS Code |
 
-- 🎓 Computer Applications Student
-- 💻 Interested in Software Engineering and Full-Stack Development
-- 🤖 Exploring Generative AI, LLMs, and AI Agents
-- ⚙️ Building practical, end-to-end software applications
-- 🌱 Continuously learning system design, backend engineering, and cloud technologies
-- 🤝 Interested in Open-Source Contributions and Collaborative Development
-- 🎯 Focused on building industry-ready engineering skills
+## Featured Projects
 
----
+| Project | Description |
+|---|---|
+| [Patek AI](https://github.com/harshitha8426-cpu/patek-ai) | AI-powered pre-meeting analyzer and verification application |
+| [Local Services Marketplace](https://github.com/harshitha8426-cpu/local-services-marketplace) | Full-stack marketplace built with Next.js, TypeScript, FastAPI, and PostgreSQL |
+| [SupportIQ AI Agent](https://github.com/harshitha8426-cpu/SupportIQ-ai-agent) | Document-aware AI support assistant for answering questions, creating tickets, and escalating cases |
+| [Multi-Agent Business Automation](https://github.com/harshitha8426-cpu/Multi-Agent-Business-Automation) | Automated business workflows using specialized planning, execution, verification, and reporting agents |
+| [Customer Churn Analysis](https://github.com/harshitha8426-cpu/Customer-Churn-Analysis) | Python-based analysis of customer attrition patterns and revenue exposure across 10,000 customer records |
+| [Civic Connect](https://github.com/harshitha8426-cpu/Civic-Connect) | Platform for reporting public issues and enabling authorities to track and resolve complaints |
+| [Smart Inventory](https://github.com/harshitha8426-cpu/smart-inventory) | Inventory and supply chain management for small businesses |
+| [Manthan](https://github.com/harshitha8426-cpu/Manthan) | Autonomous AI investigation platform for B2B SaaS billing operations |
 
-### TECHNICAL SKILLS
+## Current Focus
 
-**Languages**
+- Building scalable full-stack applications
+- Developing reliable RAG and multi-agent systems
+- Strengthening backend and system design fundamentals
+- Practicing data structures and algorithms
+- Learning cloud infrastructure and DevOps workflows
+- Contributing to open-source projects
 
-Python • JavaScript • TypeScript • SQL
+## Connect
 
-**Frontend Development**
+- [LinkedIn](https://www.linkedin.com/in/harshitha-n-742227334/)
+- [GitHub](https://github.com/harshitha8426-cpu)
 
-React.js • Next.js • HTML5 • CSS3 • Tailwind CSS
-
-**Backend Development**
-
-Python • FastAPI • REST APIs
-
-**Databases**
-
-PostgreSQL • MySQL
-
-**AI & Machine Learning**
-
-Generative AI • Large Language Models • AI Agents • RAG
-
-**Tools & Technologies**
-
-Git • GitHub • VS Code • Docker
-
----
-
-### FEATURED PROJECTS
-
-| Project | Description | Technologies |
-|---|---|---|
-| Patek AI | Agentic AI application for intelligent workflow automation | Python, AI |
-| Local Services Marketplace | Full-stack platform connecting customers and service providers | Next.js, FastAPI, PostgreSQL |
-| SupportIQ AI Agent | Intelligent customer support with document-based retrieval | Python, RAG, LLMs |
-| Multi-Agent Business Automation | AI-powered multi-agent business workflow automation | Python, AI Agents |
-| Student Performance Analysis | Data analysis and academic performance insights | Python, Data Analysis |
-| Civic Connect | Digital platform for civic engagement | Full-Stack Technologies |
-
----
-
-### CURRENT FOCUS
-
-- Developing scalable full-stack applications.
-- Exploring AI-powered software engineering.
-- Building intelligent multi-agent systems.
-- Strengthening Data Structures and Algorithms.
-- Learning system design, cloud computing, and DevOps.
-- Contributing to open-source projects.
-
----
-
-### CONNECT WITH ME
-
-**LinkedIn:** https://www.linkedin.com/in/harshitha-n-742227334/
-
-**GitHub:** https://github.com/harshitha8426-cpu
-
----
-
-### BUILD. LEARN. INNOVATE.
-
-*Passionate about technology. Driven by curiosity. Focused on building solutions that make a difference.*
+Open to learning, collaboration, and meaningful software engineering opportunities.
