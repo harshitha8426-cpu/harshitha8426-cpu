@@ -1,77 +1,85 @@
-### Aspiring Software Engineer | Full-Stack Developer | AI Enthusiast
 
-I'm a Computer Applications student passionate about **Software Engineering, Artificial Intelligence, and Full-Stack Development**. I enjoy building practical applications, exploring emerging technologies, and developing scalable solutions to real-world problems.
 
-I'm continuously strengthening my technical skills through hands-on projects, problem-solving, and exploring open-source technologies.
+### Software Engineer | Full-Stack Developer | AI Enthusiast
+
+Building intelligent applications and scalable digital solutions through software engineering and emerging technologies.
+
+I'm a Computer Applications student with a strong interest in **Software Engineering, Full-Stack Development, Artificial Intelligence, and Backend Engineering**. I enjoy transforming ideas into functional applications, solving real-world problems, and continuously exploring new technologies.
 
 ---
 
-###  Technical Skills
+### ABOUT ME
 
-**Programming Languages**
-- Python, JavaScript, TypeScript, SQL
+- 🎓 Computer Applications Student
+- 💻 Interested in Software Engineering and Full-Stack Development
+- 🤖 Exploring Generative AI, LLMs, and AI Agents
+- ⚙️ Building practical, end-to-end software applications
+- 🌱 Continuously learning system design, backend engineering, and cloud technologies
+- 🤝 Interested in Open-Source Contributions and Collaborative Development
+- 🎯 Focused on building industry-ready engineering skills
+
+---
+
+### TECHNICAL SKILLS
+
+**Languages**
+
+Python • JavaScript • TypeScript • SQL
 
 **Frontend Development**
-- HTML5, CSS3, React.js, Next.js, Tailwind CSS
+
+React.js • Next.js • HTML5 • CSS3 • Tailwind CSS
 
 **Backend Development**
-- Python, FastAPI, REST APIs
+
+Python • FastAPI • REST APIs
 
 **Databases**
-- PostgreSQL, MySQL
 
-**AI & Emerging Technologies**
-- Generative AI, Large Language Models (LLMs), AI Agents, RAG
+PostgreSQL • MySQL
 
-**Tools & Platforms**
-- Git, GitHub, VS Code, Docker
+**AI & Machine Learning**
 
----
+Generative AI • Large Language Models • AI Agents • RAG
 
-###  Areas of Interest
+**Tools & Technologies**
 
-- Software Engineering & Backend Development
-- Full-Stack Web Development
-- Artificial Intelligence & AI Agents
-- Forward Deployed Engineering
-- Data Science & Analytics
-- DevOps & Cloud Technologies
-- Open-Source Contributions
+Git • GitHub • VS Code • Docker
 
 ---
 
-###  Featured Projects
+### FEATURED PROJECTS
 
-- **Patek AI** – AI-powered agentic application designed to automate intelligent workflows.
-- **Local Services Marketplace** – Full-stack platform connecting customers with local service providers.
-- **SupportIQ AI Agent** – AI-powered customer support solution with intelligent document retrieval.
-- **Multi-Agent Business Automation** – Multi-agent system for automating business workflows.
-- **Student Performance Analysis** – Data analysis project focused on identifying academic performance patterns.
-- **Civic Connect** – Technology-driven platform focused on civic engagement and community solutions.
+| Project | Description | Technologies |
+|---|---|---|
+| Patek AI | Agentic AI application for intelligent workflow automation | Python, AI |
+| Local Services Marketplace | Full-stack platform connecting customers and service providers | Next.js, FastAPI, PostgreSQL |
+| SupportIQ AI Agent | Intelligent customer support with document-based retrieval | Python, RAG, LLMs |
+| Multi-Agent Business Automation | AI-powered multi-agent business workflow automation | Python, AI Agents |
+| Student Performance Analysis | Data analysis and academic performance insights | Python, Data Analysis |
+| Civic Connect | Digital platform for civic engagement | Full-Stack Technologies |
 
 ---
 
-###  Currently Working On
+### CURRENT FOCUS
 
+- Developing scalable full-stack applications.
+- Exploring AI-powered software engineering.
+- Building intelligent multi-agent systems.
 - Strengthening Data Structures and Algorithms.
-- Building production-oriented full-stack applications.
-- Exploring AI agents, LLMs, and RAG architectures.
-- Learning backend engineering and system design.
-- Improving GitHub contributions and open-source development.
+- Learning system design, cloud computing, and DevOps.
+- Contributing to open-source projects.
 
 ---
 
-###  Career Goals
+### CONNECT WITH ME
 
-Aspiring to become an industry-ready Software Engineer and contribute to innovative products at technology-driven organizations. Focused on continuous learning, technical excellence, and building impactful solutions.
+**LinkedIn:** https://www.linkedin.com/in/harshitha-n-742227334/
 
----
-
-### Connect With Me
-
-- **GitHub:** [My GitHub Profile](https://github.com/harshitha8426-cpu)
-- **LinkedIn:** [Connect with Me](https://www.linkedin.com/in/harshitha-n-742227334/)
+**GitHub:** https://github.com/harshitha8426-cpu
 
 ---
 
-⭐ *Always learning, building, and exploring what's possible with technology.*
+### BUILD. LEARN. INNOVATE.
+
+*Passionate about technology. Driven by curiosity. Focused on building solutions that make a difference.*
